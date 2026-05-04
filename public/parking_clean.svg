@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1670 1842" width="1670" height="1842">
+<rect width="1670" height="1842" fill="#050505"/>
+<path d="M447 1836H309.5V1807L91 1590.5H63V1452.5H81V1276.5H102V1105H81V1006.5H48.5V892.5L27.5 871.5L158 742L136.5 719L250.5 604.5L272.5 626.5L399.5 498.5L422.5 519.5H526V275H553V6.5H1008V226H1146.5V344.5H1116.5V492H1146.5V640H1116.5V704.5H1146.5V808.5H1285.5V780H1508V808.5H1657.5V1379H1354V1451.5H1370V1599.5L1348.5 1620.5L1329 1601L1135.5 1794L1155.5 1814.5L1134.5 1835L986.5 1836V1820H784.5V1801H681V1820L447 1819V1836Z" fill="#0d0d1f" stroke="#1c1c32" stroke-width="4"/>
+<g id="spots">
+  <path id="C21" d="M433 1260.5L350 1343.5V1188.5L353 1191L358.5 1185.5L433 1260.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C17" d="M597.5 1428.5L522 1504L479 1461L555 1386L597.5 1428.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C18" d="M552.5 1384.5L477 1460L438.5 1421L516 1343L552.5 1384.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C19" d="M514 1341.5L437.5 1419L398 1380.5L475 1303L514 1341.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C19_2" d="M473 1300.5L396.5 1378L357.5 1339.5L435 1262L473 1300.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C8" d="M650 1293L647.5 1290L724 1213.5L768 1258L691.5 1333L650 1293Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A19" d="M220 1369.5V1365.5H94V1423.5H218L220 1369.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A21" d="M205.5 1478L188 1519L190 1522.5L105.5 1581.5L101 1577H76.5V1464.5H91V1478H205.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A26" d="M389 1713L313 1789L277 1753L355 1674.5L361 1680L386.5 1710.5L389 1713Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A27" d="M427 1714.5H390.5L314.5 1790.5L321.5 1797V1822H433.5V1807.5H427V1714.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A32" d="M720 1684.5H663V1788.5H720V1684.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A33" d="M784 1788V1684.5H727.5L726.5 1788H784Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A31" d="M660 1791V1684.5H602V1804H666.5V1791H660Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A34" d="M841.5 1685V1804.5H799V1788H786.5V1685H841.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A36" d="M904.5 1684.5H908H958V1693H961.5V1804H904.5V1684.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A37" d="M964.5 1804.5V1693L1037 1728.5H1042V1822.5H1000V1804.5H964.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A40" d="M1134 1567.5L1095.5 1606L1200.5 1711L1214.5 1697L1213 1695L1238 1671L1134 1567.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A41" d="M1174.5 1527L1136 1565.5L1239.5 1668.5L1279 1630L1174.5 1527Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A46" d="M1312 1163.5H1257V1264.5L1255 1267L1312 1324V1163.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A8" d="M165.5 753.5L251 839L291 800L182 693.5L155 720.5L177 743L165.5 753.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A7" d="M329 762L221 654.5L184 691.5L292 799.5L329 762Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A6" d="M252 624L223.5 652.5L331.5 761L370.5 721.5L283.5 634.5L273.5 646L252 624Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A5" d="M324 595.5L286 634L371.5 720.5L410.5 681.5L324 595.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A4" d="M462 629L376.5 543L326 593L412 679.5L462 629Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A3" d="M400 519L378 540.5L464.5 627.5L536 556.5V533.5H414.5L400 519Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A2" d="M720 284.5H666V420.5H720V284.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A1" d="M779.5 284.5H723V420.5H779.5V284.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A55" d="M1103 327V320H993.5L1004.5 238H1129.5V327H1103Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A54" d="M1100 323.5H993V375.5H1099V327.268L1100 327V323.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A51" d="M1099 481H993V529H1129.5V507.5H1099V481Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A52" d="M1099 430H993V477.5H1099V430Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A53" d="M1099 426.5V379H993V426.5H1099Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A50" d="M993 582V531.5H1129.5V582H993Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A49" d="M1129.5 585H993L1004.5 641H1099V624H1129.5V585Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A48" d="M1099 700V643.5H1006.5V700H1099Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A47" d="M1288 826.5H1231V955.5H1311.5V947.5L1288 924.5V826.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A45" d="M1312 1355.5H1198V1289.5L1235.5 1252L1312 1328.5V1355.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A44" d="M1312 1358.5H1198V1414.5H1300L1312 1402.5V1358.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A43" d="M1299 1418H1198L1210 1484.5V1488.5H1311.5V1429.5L1299 1418Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A42" d="M1209.5 1492L1176.5 1524.5L1248.5 1596L1251.5 1593.5L1255 1597.5L1311.5 1541V1492H1209.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A39" d="M1093.5 1608L1056.5 1645L1160 1748L1173.5 1735L1175 1736.5L1198.5 1712.5L1093.5 1608Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A38" d="M1044.5 1728L1048.5 1724.5L1066.5 1664L1069.5 1661L1158.5 1750.5L1115.5 1793L1136.5 1814.5L1129 1821.5H1044.5V1728Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A35" d="M901.5 1685V1804H843.5V1685H901.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A30" d="M542 1684.5V1804.5H599.5V1684.5H542Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A29" d="M540 1804.5V1684.5H481V1804.5H540Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A28" d="M433.5 1695H429V1804.5H478.5V1693H474.5L433.5 1695Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A25" d="M354 1672.5L275.5 1751L232.5 1708L314.5 1626L358 1668.5L354 1672.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A24" d="M312.5 1623.5L278.5 1585.5L275.5 1583.5L191 1667.5L230 1706L312.5 1623.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A23" d="M274.5 1581.5L189.5 1665.5L150.5 1627L233.5 1544.5L274.5 1581.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A22" d="M149.5 1625.5L107.5 1583.5L191.5 1524.5L194 1527.5L227.5 1547L149.5 1625.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A20" d="M204 1475.5V1471L212 1431V1426H94V1475.5H204Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A18" d="M220.5 1305.5V1363H94.5V1290.5H116V1305.5H220.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A17" d="M220 1245H118.5V1303H220V1245Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A16" d="M220 1184.5V1242H118.5V1184.5H220Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A15" d="M220 1124.5H118.5V1182H220V1124.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A14" d="M220 1063.5V1122H119V1094.5H94V1063.5H220Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A13" d="M220.5 1004H94.5V1061H220.5V1004Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A12" d="M94 1001H220V943H63.5V993.5H94V1001Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A11" d="M219.5 941L165 895.5V892H63V941H219.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A8_2" d="M125.5 793.5L199 866.5L196 869.5L167 889.5H63.5V886L48 871.5L125.5 793.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="A9" d="M163.5 756L128 791.5L201 864.5L203.5 862.5L244 836L163.5 756Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C14" d="M1011.5 1501L935 1577.5L896.5 1538.5L973 1462.5L1011.5 1501Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B13" d="M1090 1422.5L1013.5 1499L975 1460L1051.5 1384L1090 1422.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C13" d="M971 1460.5L894.5 1537L855.5 1498.5L932.5 1422L971 1460.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B14" d="M1049.5 1382L973 1458.5L934 1420L1011 1343.5L1049.5 1382Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C12" d="M931 1420.5L854.5 1497L817 1459L893.5 1382.5L931 1420.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B15" d="M1008.5 1341L932.5 1418.5L895.5 1380.5L972 1304L1008.5 1341Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C11" d="M891 1380L814.5 1456.5L777 1418.5L853.5 1342L891 1380Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B16" d="M970.5 1302L893 1378L855.5 1340L932 1263.5L970.5 1302Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C10" d="M851 1341L774.5 1417.5L737 1379.5L813.5 1303L851 1341Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B17" d="M929.5 1262.5L853 1339L815.5 1301L892 1224.5L929.5 1262.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C9" d="M812 1301L735.5 1377.5L697.5 1339L773.5 1262.5L812 1301Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B18" d="M890.5 1222.5L814 1299L775.5 1261L852 1184L890.5 1222.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B19" d="M846.5 1178L805.5 1137.5L802.5 1135L725 1211.5L770.5 1256L846.5 1178Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C7" d="M722 1211.5L645 1288.5L607.5 1251.5L684.5 1174.5L722 1211.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B20" d="M801 1132.5L724 1209.5L686.5 1172.5L763.5 1095.5L801 1132.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C6" d="M683 1172.5L606.5 1249.5L568 1210.5L644 1134L683 1172.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C6_2" d="M761 1094.5L684.5 1171.5L646 1132.5L723 1055.5L761 1094.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C5" d="M642.5 1132L565.5 1208.5L527 1170.5L604 1093L642.5 1132Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C4" d="M525 1169L488 1131.5L565 1054L602 1091.5L525 1169Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B23" d="M604 1090L567 1052.5L644 975L681 1012.5L604 1090Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C3" d="M447 1090.5L486 1129.5L563 1052.5L524 1014L447 1090.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B24" d="M526 1011.5L565 1050.5L642 973.5L603 935L526 1011.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C2" d="M445 1089L409 1054L486.5 976L522 1012L445 1089Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B25" d="M524 1010L488 975L565.5 897L601 933L524 1010Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C1" d="M485 974L408 1051L405 1049L368 1016.5L447 936.5L485 974Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B26" d="M564 894.5L487 971.5L484 969.5L450 935.5L520.5 863.5L564 894.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B22" d="M721.5 1053.5L644.5 1130L606 1091.5L682.5 1015L721.5 1053.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C16" d="M655.5 1568.5L585.5 1563L583 1565L524 1505.5L558.5 1472L655.5 1568.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="C15" d="M692.5 1531.5L655.5 1566L560 1470.5L596 1435L692.5 1531.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B12" d="M1022.5 1172L1062.5 1210.5L1138.5 1133.5L1100 1095L1022.5 1172Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D1" d="M1102 1093L1140.5 1132L1218 1054.5L1179.5 1016L1102 1093Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D2" d="M1063.5 1054L1100.5 1092L1177.5 1014L1140 977L1063.5 1054Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D3" d="M1022.5 1014L1061 1053L1138 975L1099 937.5L1022.5 1014Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D4" d="M973.5 964.5L1017.5 1008.5L1094.5 930.5L1050.5 887.5L973.5 964.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D5" d="M934 925L971 963L1048 885L1011.5 848L934 925Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D6" d="M894 884.5L932 923L1009.5 846.5L971 808L894 884.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D7" d="M853 844.5L891 883L968.5 806.5L930 768L853 844.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D8" d="M814.5 804.5L851 842L928.5 765.5L891.5 728L814.5 804.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D9" d="M774 764L811.5 803L889 726.5L851 687.5L774 764Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D10" d="M733.5 724L771.5 762.5L848.5 685.5L809.5 647.5L733.5 724Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B11" d="M984.5 1133L1021.5 1170.5L1099 1092.5L1061 1056L984.5 1133Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B10" d="M943.5 1093L982 1131.5L1059 1054L1020.5 1016L943.5 1093Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B9" d="M894.5 1042.5L938.5 1087.5L1015.5 1010L971.5 966L894.5 1042.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B8" d="M855 1004L892 1041.5L970 964L932.5 926.5L855 1004Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B7" d="M815.5 963.5L853 1002L930.5 925L892 886.5L815.5 963.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B6" d="M775 923L812.5 961.5L890 884.5L851.5 846L775 923Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B5" d="M735.5 884L772.5 920.5L849.5 844.5L812 806.5L735.5 884Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B4" d="M695 843.5L733 882L810.5 805L772 766.5L695 843.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B3" d="M654 803L692 841.5L769.5 764.5L731 726L654 803Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B2" d="M615.5 763.5L652 800.5L729.5 723.5L692 687L615.5 763.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="B1" d="M574.5 722.5L613.5 761.5L690 685L651.5 646L574.5 722.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D11" d="M815.5 637.5H790.5V527.5H794.5L859.5 528.5V593.5L815.5 637.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D12" d="M751 637.5H788V527.5H784L719 528.5V606L751 637.5Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+  <path id="D13" d="M703 593L653 643L731.5 722.5L781 671.5L703 593Z" fill="#12122a" stroke="#3a3a6e" stroke-width="1.5"/>
+</g>
+<g id="labels" pointer-events="none">
+  <text x="391.5" y="1264.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C21</text>
+  <text x="538.2" y="1445.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C17</text>
+  <text x="495.5" y="1401.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C18</text>
+  <text x="456.0" y="1361.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C19</text>
+  <text x="415.2" y="1320.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C19</text>
+  <text x="707.8" y="1273.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C8</text>
+  <text x="157.0" y="1394.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A19</text>
+  <text x="141.0" y="1523.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A21</text>
+  <text x="333.0" y="1731.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A26</text>
+  <text x="374.0" y="1768.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A27</text>
+  <text x="691.5" y="1736.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A32</text>
+  <text x="755.2" y="1736.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A33</text>
+  <text x="634.2" y="1744.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A31</text>
+  <text x="814.0" y="1744.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A34</text>
+  <text x="933.0" y="1744.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A36</text>
+  <text x="1003.2" y="1757.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A37</text>
+  <text x="1166.8" y="1639.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A40</text>
+  <text x="1207.5" y="1597.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A41</text>
+  <text x="1283.5" y="1243.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A46</text>
+  <text x="223.0" y="766.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A8</text>
+  <text x="256.5" y="727.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A7</text>
+  <text x="297.0" y="692.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A6</text>
+  <text x="348.2" y="658.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A5</text>
+  <text x="394.0" y="611.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A4</text>
+  <text x="457.0" y="573.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A3</text>
+  <text x="693.0" y="352.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A2</text>
+  <text x="751.2" y="352.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A1</text>
+  <text x="1061.5" y="282.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A55</text>
+  <text x="1046.5" y="349.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A54</text>
+  <text x="1061.2" y="505.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A51</text>
+  <text x="1046.0" y="453.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A52</text>
+  <text x="1046.0" y="402.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A53</text>
+  <text x="1061.2" y="556.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A50</text>
+  <text x="1061.2" y="613.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A49</text>
+  <text x="1052.8" y="671.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A48</text>
+  <text x="1271.2" y="891.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A47</text>
+  <text x="1255.0" y="1303.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A45</text>
+  <text x="1255.0" y="1386.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A44</text>
+  <text x="1254.8" y="1453.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A43</text>
+  <text x="1244.0" y="1544.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A42</text>
+  <text x="1127.5" y="1678.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A39</text>
+  <text x="1101.5" y="1741.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A38</text>
+  <text x="872.5" y="1744.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A35</text>
+  <text x="570.8" y="1744.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A30</text>
+  <text x="510.5" y="1744.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A29</text>
+  <text x="453.8" y="1748.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A28</text>
+  <text x="295.2" y="1688.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A25</text>
+  <text x="251.8" y="1644.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A24</text>
+  <text x="212.5" y="1605.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A23</text>
+  <text x="167.5" y="1575.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A22</text>
+  <text x="153.0" y="1450.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A20</text>
+  <text x="157.5" y="1326.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A18</text>
+  <text x="169.2" y="1274.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A17</text>
+  <text x="169.2" y="1213.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A16</text>
+  <text x="169.2" y="1153.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A15</text>
+  <text x="157.0" y="1092.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A14</text>
+  <text x="157.5" y="1032.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A13</text>
+  <text x="141.8" y="972.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A12</text>
+  <text x="141.2" y="916.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A11</text>
+  <text x="123.5" y="841.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A8</text>
+  <text x="186.0" y="810.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">A9</text>
+  <text x="954.0" y="1520.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C14</text>
+  <text x="1032.5" y="1441.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B13</text>
+  <text x="913.2" y="1479.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C13</text>
+  <text x="991.8" y="1401.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B14</text>
+  <text x="874.0" y="1439.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C12</text>
+  <text x="952.0" y="1361.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B15</text>
+  <text x="834.0" y="1399.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C11</text>
+  <text x="913.0" y="1320.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B16</text>
+  <text x="794.0" y="1360.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C10</text>
+  <text x="872.5" y="1281.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B17</text>
+  <text x="754.8" y="1320.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C9</text>
+  <text x="833.0" y="1241.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B18</text>
+  <text x="785.8" y="1195.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B19</text>
+  <text x="664.8" y="1231.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C7</text>
+  <text x="743.8" y="1152.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B20</text>
+  <text x="625.5" y="1191.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C6</text>
+  <text x="703.5" y="1113.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C6</text>
+  <text x="584.8" y="1150.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C5</text>
+  <text x="545.0" y="1111.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C4</text>
+  <text x="624.0" y="1032.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B23</text>
+  <text x="505.0" y="1071.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C3</text>
+  <text x="584.0" y="992.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B24</text>
+  <text x="465.5" y="1032.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C2</text>
+  <text x="544.5" y="953.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B25</text>
+  <text x="426.5" y="993.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C1</text>
+  <text x="507.0" y="917.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B26</text>
+  <text x="663.8" y="1072.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B22</text>
+  <text x="589.8" y="1520.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C16</text>
+  <text x="626.2" y="1500.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">C15</text>
+  <text x="1080.5" y="1152.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B12</text>
+  <text x="1160.0" y="1074.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D1</text>
+  <text x="1120.5" y="1034.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D2</text>
+  <text x="1080.2" y="995.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D3</text>
+  <text x="1034.0" y="948.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D4</text>
+  <text x="991.0" y="905.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D5</text>
+  <text x="951.8" y="865.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D6</text>
+  <text x="910.8" y="825.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D7</text>
+  <text x="871.5" y="785.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D8</text>
+  <text x="831.5" y="745.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D9</text>
+  <text x="791.0" y="705.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D10</text>
+  <text x="1041.8" y="1113.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B11</text>
+  <text x="1001.2" y="1073.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B10</text>
+  <text x="955.0" y="1026.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B9</text>
+  <text x="912.5" y="984.0" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B8</text>
+  <text x="873.0" y="944.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B7</text>
+  <text x="832.5" y="903.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B6</text>
+  <text x="792.5" y="863.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B5</text>
+  <text x="752.8" y="824.2" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B4</text>
+  <text x="711.8" y="783.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B3</text>
+  <text x="672.5" y="743.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B2</text>
+  <text x="632.2" y="703.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">B1</text>
+  <text x="825.0" y="582.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D11</text>
+  <text x="753.5" y="582.5" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D12</text>
+  <text x="717.0" y="657.8" text-anchor="middle" dominant-baseline="central" font-family="JetBrains Mono,Consolas,monospace" font-size="26" font-weight="700" fill="rgba(255,255,255,0.5)">D13</text>
+</g>
+</svg>
